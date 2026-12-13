@@ -1,5 +1,167 @@
 [
     {
+        "title": "The Invite, 2026 - \u2605\u2605\u2605\u00bd",
+        "title_detail": {
+            "type": "text/plain",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "The Invite, 2026 - \u2605\u2605\u2605\u00bd"
+        },
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://letterboxd.com/bkapers/film/the-invite-2026/"
+            }
+        ],
+        "link": "https://letterboxd.com/bkapers/film/the-invite-2026/",
+        "id": "letterboxd-watch-1626641385",
+        "guidislink": false,
+        "published": "Sun, 13 Dec 2026 01:04:07 +1300",
+        "published_parsed": [
+            2026,
+            12,
+            12,
+            12,
+            4,
+            7,
+            5,
+            346,
+            0
+        ],
+        "letterboxd_watcheddate": "2026-12-12",
+        "letterboxd_rewatch": "No",
+        "letterboxd_filmtitle": "The Invite",
+        "letterboxd_filmyear": "2026",
+        "letterboxd_memberrating": "3.5",
+        "letterboxd_memberlike": "No",
+        "tmdb_movieid": "950028",
+        "summary": "<p><img src=\"https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48\" /></p> <p>Watched on Saturday December 12, 2026.</p>",
+        "summary_detail": {
+            "type": "text/html",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "<p><img src=\"https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48\" /></p> <p>Watched on Saturday December 12, 2026.</p>"
+        },
+        "authors": [
+            {
+                "name": "bkapers"
+            }
+        ],
+        "author": "bkapers",
+        "author_detail": {
+            "name": "bkapers"
+        }
+    },
+    {
+        "title": "Good Morning, Vietnam, 1987 - \u2605\u2605\u2605",
+        "title_detail": {
+            "type": "text/plain",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "Good Morning, Vietnam, 1987 - \u2605\u2605\u2605"
+        },
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://letterboxd.com/bkapers/film/good-morning-vietnam/"
+            }
+        ],
+        "link": "https://letterboxd.com/bkapers/film/good-morning-vietnam/",
+        "id": "letterboxd-watch-1626640347",
+        "guidislink": false,
+        "published": "Sun, 13 Dec 2026 01:02:40 +1300",
+        "published_parsed": [
+            2026,
+            12,
+            12,
+            12,
+            2,
+            40,
+            5,
+            346,
+            0
+        ],
+        "letterboxd_watcheddate": "2026-12-12",
+        "letterboxd_rewatch": "No",
+        "letterboxd_filmtitle": "Good Morning, Vietnam",
+        "letterboxd_filmyear": "1987",
+        "letterboxd_memberrating": "3.0",
+        "letterboxd_memberlike": "No",
+        "tmdb_movieid": "801",
+        "summary": "<p><img src=\"https://a.ltrbxd.com/resized/sm/upload/s8/9y/90/23/62Ve2yREvobU0qo4DxdSrShh1YO-0-600-0-900-crop.jpg?v=9ac944e058\" /></p> <p>Watched on Saturday December 12, 2026.</p>",
+        "summary_detail": {
+            "type": "text/html",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "<p><img src=\"https://a.ltrbxd.com/resized/sm/upload/s8/9y/90/23/62Ve2yREvobU0qo4DxdSrShh1YO-0-600-0-900-crop.jpg?v=9ac944e058\" /></p> <p>Watched on Saturday December 12, 2026.</p>"
+        },
+        "authors": [
+            {
+                "name": "bkapers"
+            }
+        ],
+        "author": "bkapers",
+        "author_detail": {
+            "name": "bkapers"
+        }
+    },
+    {
+        "title": "Sir\u0101t, 2025 - \u2605\u2605\u2605",
+        "title_detail": {
+            "type": "text/plain",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "Sir\u0101t, 2025 - \u2605\u2605\u2605"
+        },
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://letterboxd.com/bkapers/film/sirat-2025/"
+            }
+        ],
+        "link": "https://letterboxd.com/bkapers/film/sirat-2025/",
+        "id": "letterboxd-watch-1626643081",
+        "guidislink": false,
+        "published": "Sun, 13 Dec 2026 01:06:20 +1300",
+        "published_parsed": [
+            2026,
+            12,
+            12,
+            12,
+            6,
+            20,
+            5,
+            346,
+            0
+        ],
+        "letterboxd_watcheddate": "2026-11-28",
+        "letterboxd_rewatch": "No",
+        "letterboxd_filmtitle": "Sir\u0101t",
+        "letterboxd_filmyear": "2025",
+        "letterboxd_memberrating": "3.0",
+        "letterboxd_memberlike": "No",
+        "tmdb_movieid": "1151272",
+        "summary": "<p><img src=\"https://a.ltrbxd.com/resized/film-poster/1/0/3/7/7/7/7/1037777-sirat-2025-0-600-0-900-crop.jpg?v=1660cb1f29\" /></p> <p>Watched on Saturday November 28, 2026.</p>",
+        "summary_detail": {
+            "type": "text/html",
+            "language": "en-US",
+            "base": "https://letterboxd.com/bkapers/rss/",
+            "value": "<p><img src=\"https://a.ltrbxd.com/resized/film-poster/1/0/3/7/7/7/7/1037777-sirat-2025-0-600-0-900-crop.jpg?v=1660cb1f29\" /></p> <p>Watched on Saturday November 28, 2026.</p>"
+        },
+        "authors": [
+            {
+                "name": "bkapers"
+            }
+        ],
+        "author": "bkapers",
+        "author_detail": {
+            "name": "bkapers"
+        }
+    },
+    {
         "title": "Aftersun, 2022 - \u2605\u2605\u2605\u2605\u00bd",
         "title_detail": {
             "type": "text/plain",
