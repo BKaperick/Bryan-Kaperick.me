@@ -1,0 +1,49 @@
+<link rel="shortcut icon" type="image/x-icon" href="../../static/favicon.ico">
+<link rel="icon" type="image/x-icon" href="../../static/favicon.ico">
+<link rel="apple-touch-icon" href="../../static/favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+
+</span>
+<button id="toggle" class="top"><img src="../../static/dark-mode.webp" class="invertible"></button>
+
+<script>
+const root = document.documentElement;
+const toggle = document.getElementById("toggle");
+const darkMode = localStorage.getItem("dark-mode") || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+if (darkMode) {
+  root.classList.add("dark-theme");
+}
+toggle.addEventListener("click", () => {
+  root.classList.toggle("dark-theme");
+  if (root.classList.contains("dark-theme")) {
+    localStorage.setItem("dark-mode", true);
+  } else {
+    localStorage.removeItem("dark-mode");
+  }
+});
+</script>
+<div class="dedicated-poem-page" id="tears">
+    <p class="poem-title"><em>Job's tears</em> &ndash; December 2026</p>
+    <blockquote>
+    <div class="poem"><p><span class="line"><i>Job's tears,</span><br>
+<span class="line">they've worn the years so well.</span><br>
+<span class="line">They've got lyrics they have held...</i></span><br>
+</p></div>
+<div class="poem"><p><span class="line">	Sinners scrambled to reach his face.</span><br>
+<span class="line">	His eyes salt-pure and healing embrace.</span><br>
+<span class="line">	Seen from the hillside they drew near</span><br>
+<span class="line">	to he called Job with tears so clear.</span><br>
+<span class="line">	Streaks run bland as a veggie boil</span><br>
+<span class="line">	over cheeks downstream of mountain soil.</span><br>
+</p></div>
+<div class="poem"><p><span class="line">	One drop rebounding off his lips</span><br>
+<span class="line">	would dredge the wreck of any damned ship,</span><br>
+<span class="line">	ever since Job before was caught</span><br>
+<span class="line">	in the crossfire of twinned moonshot</span><br>
+<span class="line">	and stared down the man within and knowed</span><br>
+<span class="line">	the one that lurked around below.</span><br>
+</p></div>
+<div class="poem"><p><span class="line"><i>...So long,</span><br>
+<span class="line">the bamboo's grown so strong.</span><br>
+<span class="line">The rain returns where it belongs.</i></p></div>    </blockquote>
+    </div> 
